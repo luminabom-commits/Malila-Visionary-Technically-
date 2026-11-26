@@ -1,0 +1,6 @@
+# Malila Visionary Technically (MVT v2) Release Checksums v2.0.0 (2026-11-26)
+# © 2026 Lumina Bom Commits, Malila Visionary, Machermax Development. All Rights Reserved.
+624cb558cb9f1d8968fb09f55058802e521abfa56a369063db52ca320c085c7f  mvt-v2-desktop-suite-v2.0.0.zip
+66a671a5536806927dbf235e49bcd29478dbf672d0d8a8dbb6ad626eac152f2f  mvt-v2-cli-sdk-v2.0.0.zip
+1a60cc64f47f1dcd294c90114789ada6a5ee3250cd4af6b45e8459e91e9aa48b  mvt-v2-release-builder-v2.0.0.zip
+5205cbbf24f8ee973d834c1bfc5f98021af316019775b4fb8f8e9886a180de6b  mvt_v2.py
